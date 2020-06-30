@@ -6,12 +6,12 @@ Guide-Prof Ashwin.R.Kubasadgoudar
 
 Team members:-
 
-1.Anushree H.R 
+1.Anushree H.R (1355)
                
-2.Anjali.P.Mahalingapur
+2.Anjali.P.Mahalingapur (1321)
 
-3.D.AdarshKumar
+3.D.AdarshKumar (1336)
 
-4.Naman.Sharma
+4.Naman.Sharma (1328)
  
 
