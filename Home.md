@@ -2,7 +2,7 @@
 
 Project title-  **Dharwad peda making machine**
 
-Guide-** Prof Ashwin.R.Kubasadgoudar**
+Guide-  **Prof Ashwin.R.Kubasadgoudar**
 
 Team members:-
 
