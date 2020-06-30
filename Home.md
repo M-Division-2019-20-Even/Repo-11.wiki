@@ -1,6 +1,6 @@
 Welcome to the Repo-11 wiki!
 
-Project title-## Dharwad peda making machine
+Project title-  **Dharwad peda making machine**
 
 Guide- Prof Ashwin.R.Kubasadgoudar
 
